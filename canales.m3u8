@@ -6,7 +6,7 @@ https://ugc-cdn-caching-n3zlph1av5rmll3zwr.cloudwindow-route.com/engine/hls2/01/
 #EXTINF:-2 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Canal_7_San_Salvador_de_Jujuy_%28Logo_2007%29.png", Canal 7
 https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/chunklist_w392651945_b798304.m3u8
 
-#EXTINF:-3, Pelicula
+#EXTINF:-3, Pelicula ss
 https://edge2-waw-sprintcdn.r66nv9ed.com/hls2/06/12421/8hwmhhkg92ec_x/index-v1-a1.m3u8?t=qyp4sc5FN7ESNAjc-fvHVWwd7uOHDcFS0PpN4dMe8Lg&s=1797178438&e=10800&f=62109739&srv=1060&asn=52312&sp=5500&p=0
 
 #EXTINF:-5, GTV
